@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Location vue sur mer</title>
+<style>
+  :root{
+    --deep:#04304a; --sea:#0e6e8c; --foam:#eaf6f6; --sand:#f5efe3; --accent:#e8985a;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--sand); color:var(--deep);
+  }
+  .hero{
+    position:relative; height:340px; overflow:hidden;
+    background:linear-gradient(180deg,#bfe3ea 0%, #4fa3b8 40%, var(--sea) 75%, var(--deep) 100%);
+    display:flex; align-items:flex-end; justify-content:center;
+  }
+  .hero svg{position:absolute; bottom:0; left:0; width:100%; height:120px;}
+  .hero h1{
+    position:relative; z-index:2; color:#fff; text-align:center;
+    font-size:26px; font-weight:800; padding:0 24px 40px; text-shadow:0 2px 10px rgba(0,0,0,.25);
+    line-height:1.3;
+  }
+  .card{
+    max-width:520px; margin:-30px auto 0; background:#fff; border-radius:20px 20px 0 0;
+    padding:32px 24px 40px; box-shadow:0 -6px 24px rgba(4,48,74,.08);
+  }
+  .badge{
+    display:inline-block; background:var(--accent); color:#fff; font-size:12px; font-weight:700;
+    padding:5px 12px; border-radius:20px; letter-spacing:.03em;
+  }
+  .fr, .ar{ margin-top:20px; }
+  .fr p{ font-size:16px; line-height:1.6; color:#233; }
+  .ar{ direction:rtl; text-align:right; border-top:1px solid #eee; padding-top:20px; }
+  .ar p{ font-size:16px; line-height:1.9; color:#233; }
+  .features{ display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; }
+  .feature{
+    background:var(--foam); color:var(--sea); font-size:13px; font-weight:600;
+    padding:6px 12px; border-radius:10px;
+  }
+  .cta{
+    margin-top:28px; display:flex; flex-direction:column; gap:10px;
+  }
+  a.call{
+    background:var(--sea); color:#fff; text-decoration:none; text-align:center;
+    padding:14px; border-radius:12px; font-weight:700; font-size:16px;
+  }
+  a.call span{ opacity:.85; font-weight:500; font-size:13px; display:block; margin-top:2px; }
+  .foot{ text-align:center; font-size:12px; color:#999; margin-top:24px; }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <svg viewBox="0 0 500 120" preserveAspectRatio="none">
+    <path d="M0,60 C100,100 200,20 300,60 C400,100 450,40 500,60 L500,120 L0,120 Z" fill="#0a5a76" opacity="0.6"/>
+    <path d="M0,80 C120,40 250,110 380,60 C440,35 470,70 500,80 L500,120 L0,120 Z" fill="#04304a"/>
+  </svg>
+  <h1>Location vue sur mer — S+1 &amp; S+2</h1>
+</div>
+
+<div class="card">
+  <span class="badge">Meilleur prix</span>
+
+  <div class="fr">
+    <p>Profitez d'une location au meilleur prix : appartements S+1 et S+2 à seulement 250 m de la mer, avec une vue imprenable, l'eau courante disponible en permanence, dans un logement climatisé et haut de gamme.</p>
+    <div class="features">
+      <span class="feature">250 m de la mer</span>
+      <span class="feature">Vue sur mer</span>
+      <span class="feature">Eau jamais coupée</span>
+      <span class="feature">Climatisé</span>
+      <span class="feature">Standing luxueux</span>
+    </div>
+  </div>
+
+  <div class="ar">
+    <p>استمتع بإيجار بأفضل الأسعار: شقق من غرفة أو غرفتين على بعد 250 مترًا فقط من البحر، بإطلالة رائعة على البحر، مع توفر الماء بشكل دائم، في سكن مكيّف وفاخر.</p>
+  </div>
+
+  <div class="cta">
+    <a class="call" href="tel:+21629064895">Appeler maintenant — 29 064 895<span>اتصل الآن</span></a>
+  </div>
+
+  <p class="foot">Contact direct pour réservation et disponibilités</p>
+</div>
+
+</body>
+</html>
